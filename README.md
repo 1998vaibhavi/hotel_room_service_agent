@@ -6,7 +6,7 @@ Conversational hotel room-service assistant powered by LangGraph, Gemini, and Mo
  
 ## Features
  
-- Natural language food orderingve
+- Natural language food ordering
 - Multi-turn conversation handling
 - Menu search with availability checks
 - Conversational ordering with clarification, recommendation, and order-confirmation loops.
